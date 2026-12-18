@@ -1,0 +1,69 @@
+# MP3 Tag Reader & Editor 🎵
+
+## 📌 Project Overview
+The MP3 Tag Reader & Editor is a C-based application developed to read, display, and modify metadata information stored in MP3 audio files.
+
+The project works with the **ID3v2.3** tag format and allows users to view and edit important MP3 file details.
+
+## 🚀 Features
+
+### 1. View MP3 Tags
+- Read ID3v2.3 metadata from MP3 files.
+- Display audio information such as:
+  - Title
+  - Artist
+  - Album
+  - Year
+  - Genre
+  - Comment
+
+### 2. Edit MP3 Tags
+- Modify existing MP3 metadata.
+- Update song information.
+- Save the modified tags into an MP3 file.
+
+## 🛠️ Technologies Used
+- Programming Language: C
+- File Handling
+- Structures
+- Pointers
+- Dynamic Memory Allocation
+- ID3v2.3 Metadata Format
+
+## 📂 Supported ID3v2.3 Frames
+
+| Frame ID | Description |
+|---|---|
+| TIT2 | Title |
+| TPE1 | Artist |
+| TALB | Album |
+| TYER | Year |
+| TCON | Genre |
+| COMM | Comment |
+| APIC | Album Artwork |
+
+## 💻 Concepts Implemented
+- File operations (`fopen`, `fread`, `fwrite`, `fseek`)
+- Binary file handling
+- String manipulation
+- Dynamic memory allocation
+- Modular programming
+- Command-line arguments
+
+## 🎯 Learning Outcomes
+- Understanding MP3 file structure.
+- Working with ID3v2.3 metadata.
+- Improving C programming skills.
+- Understanding binary file operations.
+- Implementing real-world file editing concepts.
+
+## 👩‍💻 Author
+**Sinchana KN**
+
+Electronics and Communication Engineering
+
+GitHub: [sinchanakn98-wq](https://github.com/sinchanakn98-wq)
+
+---
+
+⭐ This project helped me strengthen my understanding of C programming, file handling, and audio metadata management.
